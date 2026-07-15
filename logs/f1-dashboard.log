@@ -1,0 +1,6 @@
+2026-07-16 03:20:08 [INFO ] com.apexanalytics.f1dashboard.Main - Starting ApexAnalytics: F1 Strategic Command
+2026-07-16 03:20:08 [WARN ] com.apexanalytics.f1dashboard.Main - Could not load application icon: Cannot invoke "java.net.URL.toExternalForm()" because the return value of "java.lang.Class.getResource(String)" is null
+2026-07-16 03:20:09 [INFO ] com.apexanalytics.f1dashboard.Main - Application started successfully
+2026-07-16 03:23:10 [INFO ] com.apexanalytics.f1dashboard.Main - Starting ApexAnalytics: F1 Strategic Command
+2026-07-16 03:23:10 [WARN ] com.apexanalytics.f1dashboard.Main - Could not load application icon: Cannot invoke "java.net.URL.toExternalForm()" because the return value of "java.lang.Class.getResource(String)" is null
+2026-07-16 03:23:11 [INFO ] com.apexanalytics.f1dashboard.Main - Application started successfully

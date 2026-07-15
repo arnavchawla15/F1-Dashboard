@@ -1,0 +1,358 @@
+/* ============================================================================
+   ApexAnalytics: F1 Strategic Command - Theme Stylesheet
+   Carbon Fiber Dark Mode with Mercedes AMG Pit Wall Aesthetic
+   ============================================================================ */
+
+/* Global Root Styling */
+.root {
+    -fx-background-color: #15151E;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: Arial, sans-serif;
+    -fx-font-size: 12px;
+}
+
+/* ============================================================================
+   BORDER PANE STYLING
+   ============================================================================ */
+
+.border-pane {
+    -fx-background-color: #15151E;
+}
+
+/* ============================================================================
+   TOP BAR & HEADERS
+   ============================================================================ */
+
+.top-header {
+    -fx-background-color: #1a1a24;
+    -fx-border-color: #E10600;
+    -fx-border-width: 0 0 2 0;
+    -fx-padding: 15;
+}
+
+.header-title {
+    -fx-font-size: 32px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Titillium Web", Arial;
+}
+
+.header-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #B0B0B0;
+}
+
+.status-indicator {
+    -fx-font-size: 12px;
+    -fx-text-fill: #E10600;
+    -fx-font-weight: bold;
+}
+
+/* ============================================================================
+   PANELS & CARDS
+   ============================================================================ */
+
+.panel {
+    -fx-padding: 15;
+    -fx-border-color: #E10600;
+    -fx-border-width: 1;
+    -fx-background-color: #1a1a24;
+}
+
+.panel:hover {
+    -fx-border-width: 2;
+    -fx-effect: dropshadow(gaussian, rgba(225, 6, 0, 0.6), 15, 0, 0, 5);
+}
+
+.race-card {
+    -fx-border-color: #E10600;
+    -fx-border-width: 1;
+    -fx-background-color: linear-gradient(to bottom right, #1a1a24 0%, #0f0f18 100%);
+    -fx-padding: 0;
+}
+
+.race-card:hover {
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 2;
+    -fx-background-color: #25252f;
+}
+
+/* ============================================================================
+   BUTTONS
+   ============================================================================ */
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #E10600 0%, #B30500 100%);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20 10 20;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+}
+
+.button:hover {
+    -fx-background-color: #FF6B6B;
+}
+
+.button:pressed {
+    -fx-background-color: #B30500;
+}
+
+.button:disabled {
+    -fx-background-color: #333333;
+    -fx-text-fill: #666666;
+    -fx-opacity: 0.6;
+}
+
+/* ============================================================================
+   TABLE VIEW & LEADERBOARD
+   ============================================================================ */
+
+.table-view {
+    -fx-background-color: #0f0f18;
+    -fx-control-inner-background: #0f0f18;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #333333;
+    -fx-padding: 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: linear-gradient(to bottom, #1a1a24 0%, #15151E 100%);
+    -fx-border-color: #E10600 #333333 #E10600 #333333;
+    -fx-text-fill: #E10600;
+    -fx-font-weight: bold;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #1a1a24;
+}
+
+.table-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #0f0f18;
+    -fx-border-color: #333333;
+    -fx-padding: 8;
+}
+
+.table-row-cell {
+    -fx-background-color: #0f0f18;
+    -fx-border-color: #333333;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: linear-gradient(to right, #E10600 0%, transparent 100%);
+}
+
+/* ============================================================================
+   LABELS & TEXT
+   ============================================================================ */
+
+.label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+}
+
+.label-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #E10600;
+}
+
+.label-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #B0B0B0;
+}
+
+.label-accent {
+    -fx-text-fill: #E10600;
+    -fx-font-weight: bold;
+}
+
+.label-success {
+    -fx-text-fill: #00FF00;
+}
+
+.label-warning {
+    -fx-text-fill: #FFA500;
+}
+
+.label-critical {
+    -fx-text-fill: #FF4444;
+}
+
+/* ============================================================================
+   PROGRESS BAR & GAUGE STYLING
+   ============================================================================ */
+
+.progress-bar {
+    -fx-control-inner-background: #333333;
+    -fx-padding: 5;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #E10600 0%, #FF6B6B 100%);
+    -fx-effect: dropshadow(gaussian, rgba(225, 6, 0, 0.5), 5, 0, 0, 0);
+}
+
+/* ============================================================================
+   SCROLL PANE
+   ============================================================================ */
+
+.scroll-pane {
+    -fx-background-color: #15151E;
+    -fx-control-inner-background: #15151E;
+}
+
+.scroll-pane .viewport {
+    -fx-background-color: #15151E;
+}
+
+.scroll-bar {
+    -fx-background-color: #0D0D14;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #E10600;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #FF6B6B;
+}
+
+/* ============================================================================
+   SEPARATOR & DIVIDERS
+   ============================================================================ */
+
+.separator {
+    -fx-border-color: #E10600;
+    -fx-padding: 5;
+}
+
+.separator:vertical {
+    -fx-border-width: 1 0 0 0;
+}
+
+.separator:horizontal {
+    -fx-border-width: 0 1 0 0;
+}
+
+/* ============================================================================
+   COMBO BOX & DROPDOWN
+   ============================================================================ */
+
+.combo-box {
+    -fx-background-color: #1a1a24;
+    -fx-border-color: #E10600;
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 8;
+}
+
+.combo-box:focused {
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 2;
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: #0f0f18;
+    -fx-border-color: #E10600;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #FFFFFF;
+    -fx-background-color: #0f0f18;
+}
+
+.combo-box-popup .list-cell:filled:selected {
+    -fx-background-color: #E10600;
+}
+
+/* ============================================================================
+   TEXT INPUT
+   ============================================================================ */
+
+.text-field,
+.text-area {
+    -fx-background-color: #0D0D14;
+    -fx-border-color: #E10600;
+    -fx-text-fill: #FFFFFF;
+    -fx-control-inner-background: #0D0D14;
+    -fx-padding: 8;
+}
+
+.text-field:focused,
+.text-area:focused {
+    -fx-border-color: #FF6B6B;
+    -fx-border-width: 2;
+}
+
+/* ============================================================================
+   FOOTER STYLING
+   ============================================================================ */
+
+.footer {
+    -fx-background-color: #0D0D14;
+    -fx-border-color: #E10600;
+    -fx-border-width: 2 0 0 0;
+    -fx-padding: 15;
+}
+
+
+/* Specific panel classes for use in code */
+.leaderboard-panel {
+    -fx-background-color: #0f0f18;
+    -fx-border-color: #E10600;
+    -fx-border-width: 1;
+    -fx-padding: 15;
+}
+
+.glass-effect {
+    -fx-background-color: #15151E;
+    -fx-padding: 15;
+}
+/* ============================================================================
+   TRANSPARENCY & EFFECTS
+   ============================================================================ */
+
+.transparent-pane {
+    -fx-background-color: rgba(21, 21, 30, 0.85);
+    -fx-border-color: #E10600;
+}
+
+.glass-effect {
+    -fx-background-color: rgba(21, 21, 30, 0.95);
+    -fx-effect: dropshadow(gaussian, rgba(225, 6, 0, 0.3), 15, 0, 0, 5);
+}
+
+/* ============================================================================
+   SPECIAL STATES & ANIMATIONS
+   ============================================================================ */
+
+.live-indicator {
+    -fx-fill: #E10600;
+    -fx-effect: dropshadow(gaussian, rgba(225, 6, 0, 0.8), 10, 0, 0, 0);
+}
+
+.pit-warning {
+    -fx-text-fill: #FF4444;
+    -fx-font-weight: bold;
+}
+
+.pit-optimal {
+    -fx-text-fill: #00FF00;
+}
+
+.pit-caution {
+    -fx-text-fill: #FFA500;
+}
+
+/* ============================================================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================================================ */
+
+@media (prefers-color-scheme: dark) {
+    .root {
+        -fx-background-color: #15151E;
+    }
+}
